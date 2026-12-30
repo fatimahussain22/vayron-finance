@@ -1,0 +1,11 @@
+{
+  "name": "narration-voice-generator",
+  "private": true,
+  "type": "module",
+  "description": "Makes the narration audio files with the free Kokoro voice model (af_heart). Not part of the app.",
+  "scripts": { "generate": "node generate.mjs" },
+  "dependencies": {
+    "kokoro-js": "^1.2.1",
+    "@breezystack/lamejs": "^1.2.7"
+  }
+}

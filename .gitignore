@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+.env*
+# made by "npm run offline"
+deliverables/
+# only on Fatima's computer: test scripts, test pictures and private notes
+reference/
+screenshots/
+test-clips/
+tools/check*
+tools/chrome.mjs
+tools/voice/test-clip.mjs
+CLAUDE.local.md
+.claude/
+tools/voice/estimate.mjs
